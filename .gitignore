@@ -1,0 +1,8 @@
+# local test output and console diagnostic reports
+reports/
+build/
+
+# private research notes and rehearsal data (contain the owner's library details)
+docs/RESEARCH.md
+docs/superpowers/
+layout/rehearse.py
