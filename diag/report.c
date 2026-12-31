@@ -472,7 +472,7 @@ static int report_database(Out *o, sqlite3 *db, char *mid, size_t mid_size)
 
     unsigned v = (unsigned)strtol(text, NULL, 10);
 
-    put(o, "State %u (expected 60), schema %u (expected 7), language %u, region %u, format %u, model %u\n",
+    put(o, "State %u (59 on 3.60, 60 on 3.65), schema %u (7 on 3.65), language %u, region %u, format %u, model %u\n",
         v & 0xFF, v >> 8 & 0xFF, v >> 16 & 0x1F, v >> 21 & 0x1F, v >> 26 & 7, v >> 30 & 1);
     query_text(db, "SELECT COUNT(*) FROM tbl_appinfo_page WHERE pageNo>=0", text, sizeof(text));
     put(o, "Home pages: %s\n", text);

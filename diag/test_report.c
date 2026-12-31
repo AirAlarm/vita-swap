@@ -98,7 +98,7 @@ int main(void)
     CHECK(diag_report(&in, s_out, sizeof(s_out)) == 0);
     puts(s_out);
     HAS("Integrity: ok");
-    HAS("State 60 (expected 60), schema 7 (expected 7), language 1, region 2, format 0, model 0");
+    HAS("State 60 (59 on 3.60, 60 on 3.65), schema 7 (7 on 3.65), language 1, region 2, format 0, model 0");
     HAS("Home pages: 2\n");
     HAS("Pages with their own background: 1\n");
     HAS("Card ID known to this console: yes");
